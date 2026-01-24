@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promises for Aliza ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { background: #050505; display: flex; justify-content: center; align-items: center; min-height: 100vh; flex-direction: column; text-align: center; }
+        
+        .photo-container { position: relative; width: 280px; height: 380px; margin-bottom: 30px; opacity: 0; animation: fadeIn 2s forwards; }
+        .photo-container img { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; position: relative; z-index: 2; border: 2px solid #ff4d6d; }
+        
+        .glow-effect { position: absolute; inset: -15px; background: #ff4d6d; border-radius: 25px; filter: blur(30px); z-index: 1; opacity: 0; animation: startGlow 3s 2s forwards; }
+        
+        @keyframes fadeIn { to { opacity: 1; } }
+        @keyframes startGlow { to { opacity: 0.8; transform: scale(1.1); } }
+
+        #promises-section { display: none; animation: fadeIn 2s; }
+        .promise-btn { display: block; width: 90%; max-width: 400px; margin: 15px auto; padding: 15px; background: #1a1616; border: 1px solid #ff4d6d; color: white; border-radius: 50px; cursor: pointer; transition: 0.3s; font-weight: bold; }
+        .promise-btn:hover { background: #ff4d6d; box-shadow: 0 0 20px #ff4d6d; }
+    </style>
+</head>
+<body>
+
+    <div id="photo-stage">
+        <h2 style="color: #ffb3c1; margin-bottom: 20px;">You are my only one, Aliza...</h2>
+        <div class="photo-container">
+            <img src="aliza_special.jpg" alt="Aliza">
+            <div class="glow-effect"></div>
+        </div>
+    </div>
+
+    <div id="promises-section">
+        <h1 class="glow-text">My Promises to You, Aliza</h1>
+        <form action="https://formspree.io/f/mwvvlzzo" method="POST">
+            <button type="submit" name="Promise" value="Always Together" class="promise-btn">I promise to always be yours. 💍</button>
+            <button type="submit" name="Promise" value="Keep Happy" class="promise-btn">I promise to keep you happy forever. 😊</button>
+            <button type="submit" name="Promise" value="Never Leave" class="promise-btn">I promise to never leave your side. 🤝</button>
+        </form>
+    </div>
+
+    <script>
+        setTimeout(() => {
+            document.getElementById('photo-stage').style.display = 'none';
+            document.getElementById('promises-section').style.display = 'block';
+        }, 7000);
+    </script>
+</body>
+</html>
