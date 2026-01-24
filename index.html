@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday My Queen ❤️</title>
+    <title>Happy Birthday Aliza ❤️</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
 </head>
@@ -13,30 +13,30 @@
         <audio id="birthdaySong" loop>
             <source src="song.mp3" type="audio/mpeg">
         </audio>
-        <button id="playBtn" onclick="startEverything()">Click to Start Surprise 🎁</button>
+        <button id="playBtn" onclick="startEverything()">Click to Start Aliza's Surprise 🎁</button>
     </div>
 
     <div class="glow-border"></div>
 
     <div id="main-content">
         <section id="hero">
-            <h1 class="glow-text">Happy Birthday, [Name]!</h1>
+            <h1 class="glow-text">Happy Birthday, Aliza!</h1>
             <p id="typewriter"></p>
         </section>
 
         <section id="album">
             <h2 class="section-title">Our Best Memories</h2>
             <div class="gallery">
-                <div class="card"><img src="pic1.jpg" alt="Memory 1"><p>Where it all began... ✨</p></div>
+                <div class="card"><img src="pic1.jpg" alt="Memory 1"><p>Every moment with you is magic... ✨</p></div>
                 <div class="card"><img src="pic2.jpg" alt="Memory 2"><p>That beautiful smile! 😍</p></div>
-                <div class="card"><img src="pic3.jpg" alt="Memory 3"><p>Forever to go! ♾️</p></div>
+                <div class="card"><img src="pic3.jpg" alt="Memory 3"><p>My Forever Queen ♾️</p></div>
             </div>
         </section>
 
         <section id="proposal">
             <div class="proposal-card">
                 <h2>I have a question...</h2>
-                <p>Will you stay by my side for the rest of our lives?</p>
+                <p>Will you stay by my side for the rest of our lives, Aliza?</p>
                 <div class="btn-group">
                     <button id="yesBtn" onclick="showFinalPage()">YES!</button>
                     <button id="noBtn">No</button>
@@ -47,25 +47,23 @@
 
     <section id="final-page" style="display: none;">
         <div class="love-letter-box">
-            <h1 class="glow-text">My Dearest [Name],</h1>
+            <h1 class="glow-text">My Dearest Aliza,</h1>
             <p class="letter-text">
-                I've spent the last 2 months building this just for you. Every line of code, every pixel, and every animation was made while thinking of you. You are the best thing that ever happened to me. Happy Birthday, my love! ❤️
+                I've spent the last 2 months building this just for you. Every line of code was written while thinking of you. You are my world. ❤️
             </p>
             
             <form action="https://formspree.io/f/mwvvlzzo" method="POST" id="love-form">
+                <input type="hidden" name="_next" value="https://your-username.github.io/your-repo-name/thanks.html">
+                
                 <div class="form-group">
-                    <label>Hamari sab se pyari memory kaunsi hai? ✨</label>
-                    <input type="text" name="favorite_memory" placeholder="Write here..." required>
+                    <label>Aliza, hamari sab se pyari memory kaunsi hai? ✨</label>
+                    <input type="text" name="favorite_memory" required>
                 </div>
                 <div class="form-group">
-                    <label>Aap mujhse kitna pyar karti hain? (0-100%) 😍</label>
-                    <input type="number" name="love_percentage" placeholder="1000%" required>
+                    <label>Aap mujhse kitna pyar karti hain? 😍</label>
+                    <input type="text" name="love_amount" required>
                 </div>
-                <div class="form-group">
-                    <label>Future ke liye koi promise? 💍</label>
-                    <textarea name="promise" placeholder="Your promise to me..." required></textarea>
-                </div>
-                <button type="submit" class="submit-btn">Send My Answers to Your Heart ❤️</button>
+                <button type="submit" class="submit-btn">Send to My Heart ❤️</button>
             </form>
         </div>
     </section>
