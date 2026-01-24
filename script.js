@@ -6,13 +6,14 @@ function startEverything() {
 }
 
 function startTypewriter() {
-    const text = "You are the most amazing person in my life. Every day feels like a dream with you... Happy Birthday My Queen! ❤️";
+    const text = "Every second I spent coding this, I was thinking about you... Scroll down, I have a surprise for you! ❤️";
     let i = 0;
+    const speed = 70;
     function type() {
         if (i < text.length) {
             document.getElementById("typewriter").innerHTML += text.charAt(i);
             i++;
-            setTimeout(type, 100);
+            setTimeout(type, speed);
         }
     }
     type();
@@ -28,15 +29,17 @@ function createHeart() {
     setTimeout(() => heart.remove(), 5000);
 }
 
+function showFinalPage() {
+    document.getElementById('main-content').style.display = 'none';
+    document.getElementById('final-page').style.display = 'flex';
+    window.scrollTo(0, 0);
+}
+
 const noBtn = document.getElementById('noBtn');
 noBtn.addEventListener('mouseover', () => {
-    const x = Math.random() * (window.innerWidth - 100);
-    const y = Math.random() * (window.innerHeight - 100);
+    const x = Math.random() * (window.innerWidth - 150);
+    const y = Math.random() * (window.innerHeight - 150);
     noBtn.style.position = 'fixed';
     noBtn.style.left = x + 'px';
     noBtn.style.top = y + 'px';
-});
-
-document.getElementById('yesBtn').addEventListener('click', () => {
-    alert("I love you more than words can say! 💍❤️");
 });
